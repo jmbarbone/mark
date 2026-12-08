@@ -1,4 +1,4 @@
-# mark (development version)
+# mark 0.9.1
 
 * resolves CRAN dev `structure()` errors [#273](https://github.com/jmbarbone/mark/issues/273)
 
