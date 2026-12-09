@@ -33,7 +33,7 @@ Transposes a `data.frame` as a `data.frame`
 x <- data.frame(col_a = Sys.Date() + 1:5, col_b = letters[1:5], col_c = 1:5)
 t_df(x)
 #>   colname      row_1      row_2      row_3      row_4      row_5
-#> 1   col_a 2026-11-28 2026-11-29 2026-11-30 2026-12-01 2026-12-02
+#> 1   col_a 2026-12-10 2026-12-11 2026-12-12 2026-12-13 2026-12-14
 #> 2   col_b          a          b          c          d          e
 #> 3   col_c          1          2          3          4          5
 ```

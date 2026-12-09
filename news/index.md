@@ -1,6 +1,8 @@
 # Changelog
 
-## mark (development version)
+## mark 0.9.1
+
+CRAN release: 2026-12-08
 
 - resolves CRAN dev
   [`structure()`](https://rdrr.io/r/base/structure.html) errors

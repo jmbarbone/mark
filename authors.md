@@ -8,15 +8,15 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/jmbarbone/mark/blob/v0.9.0.9001/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/jmbarbone/mark/blob/v0.9.1/DESCRIPTION)
 
 Barbone J (2026). *mark: Multipurpose Aids for R Kit*. R package version
-0.9.0.9001, <https://CRAN.R-project.org/package=mark>.
+0.9.1, <https://CRAN.R-project.org/package=mark>.
 
     @Manual{,
       title = {mark: Multipurpose Aids for R Kit},
       author = {Jordan Mark Barbone},
       year = {2026},
-      note = {R package version 0.9.0.9001},
+      note = {R package version 0.9.1},
       url = {https://CRAN.R-project.org/package=mark},
     }

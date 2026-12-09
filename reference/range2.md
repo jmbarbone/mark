@@ -34,17 +34,17 @@ respectively
 x <- rep(1:1e5, 100)
 system.time(rep(range(x),  100))
 #>    user  system elapsed 
-#>   0.024   0.016   0.040 
+#>   0.021   0.011   0.032 
 system.time(rep(range2(x), 100))
 #>    user  system elapsed 
-#>   0.012   0.000   0.013 
+#>   0.011   0.000   0.011 
 x[sample(x, 1e5)] <- NA
 
 system.time(rep(range(x, na.rm = TRUE), 100))
 #>    user  system elapsed 
-#>   0.320   0.102   0.422 
+#>   0.369   0.072   0.441 
 system.time(rep(range2(x, na.rm = TRUE), 100))
 #>    user  system elapsed 
-#>   0.014   0.000   0.013 
+#>   0.012   0.000   0.011 
 # }
 ```
