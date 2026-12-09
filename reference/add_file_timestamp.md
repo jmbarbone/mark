@@ -44,7 +44,7 @@ file1 <- tempfile(fileext = ".txt")
 file2 <- tempfile()
 
 add_file_timestamp(file1)
-#> /tmp/RtmpziJ1Ul/file1cb53ae38491 2026-12-09 050030.txt
+#> /tmp/RtmpM0CDn0/file1cad3c84db4e 2026-12-09 050446.txt
 add_file_timestamp(file2)
-#> /tmp/RtmpziJ1Ul/file1cb515ca1aed 2026-12-09 050030
+#> /tmp/RtmpM0CDn0/file1cad1e4c7616 2026-12-09 050446
 ```

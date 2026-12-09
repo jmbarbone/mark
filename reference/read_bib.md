@@ -88,7 +88,7 @@ if (fuj::available_namespace("bib2df") & fuj::available_namespace("bench")) {
 #> # A tibble: 3 × 9
 #>   expression      min median `itr/sec` mem_alloc `gc/sec` n_itr  n_gc total_time
 #>   <bch:expr> <bch:tm> <bch:>     <dbl> <bch:byt>    <dbl> <int> <dbl>   <bch:tm>
-#> 1 read_bib     1.44ms 1.53ms      648.    9.41KB     9.07   286     4      441ms
-#> 2 bib2df       4.84ms 5.08ms      193.     8.6MB     6.72    86     3      446ms
-#> 3 foo          2.48ms 2.57ms      379.   385.4KB     6.65   171     3      451ms
+#> 1 read_bib     1.47ms  1.6ms      617.    9.41KB     9.07   272     4      441ms
+#> 2 bib2df       4.75ms 5.33ms      187.     8.6MB     6.76    83     3      444ms
+#> 3 foo           2.5ms 2.68ms      368.   385.4KB     6.65   166     3      451ms
 ```

@@ -88,8 +88,8 @@ if (fuj::available_namespace("bench")) {
 #> # A tibble: 2 × 13
 #>   expression     min  median `itr/sec` mem_alloc `gc/sec` n_itr  n_gc total_time
 #>   <bch:expr> <bch:t> <bch:t>     <dbl> <bch:byt>    <dbl> <int> <dbl>   <bch:tm>
-#> 1 fizzbuzz(…  42.8ms  43.6ms      22.7    5.19MB     2.27    10     1      441ms
-#> 2 fizzbuzz_… 456.5µs 489.1µs    1951.    38.21MB    75.8    489    19      251ms
+#> 1 fizzbuzz(…  41.2ms  42.4ms      23.4    5.19MB     2.34    10     1      428ms
+#> 2 fizzbuzz_… 447.6µs 468.4µs    2080.    38.21MB    84.0    495    20      238ms
 #> # ℹ 4 more variables: result <list>, memory <list>, time <list>, gc <list>
 # }
 ```
